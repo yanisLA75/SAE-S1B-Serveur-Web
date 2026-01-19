@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP Binôme 05</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <h1>Bienvenue sur le serveur de admin_GrXX_Binome05</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="presentation.html">Présentation</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section>
+        <h2>Objectifs S1-B5 à B6 réalisés</h2>
+        <p><span class="status-dot"></span> Le serveur Apache fonctionne sur Debian 12.</p>
+    </section>
+    <h3>Environnement technique :</h3>
+    <p>Système : Debian 12 (VM VirtualBox)</p>
+    <p>Serveur Web : Apache 2.4</p>
+    <p>Éditeur : PhpStorm avec déploiement automatique</p>
+    <a href="presentation.html" style="color: #2ecc71; text-decoration: underline;">Consulter le tutoriel de configuration</a>
+    <h3>Réalisé par :</h3>
+    <ul>
+        <li>Yanis Laoula </li>
+    </ul>
+    <section id="gantt">
+        <h2>Diagramme de Gantt du Projet</h2>
+        <div class="gantt-container">
+            <img src="img/gantt-final.png" alt="Diagramme de Gantt">
+        </div>
+    </section>
+    <section id="realisation">
+        <h2>Réalisation technique</h2>
+        <p>Le déploiement de ce serveur a suivi une méthodologie rigoureuse, articulée autour de quatre piliers techniques :</p>
+
+        <div class="step">
+            <h3>1. Virtualisation & Système</h3>
+            <p>Nous avons commencé par créer un environnement isolé sous <strong>VirtualBox</strong>, en allouant les ressources nécessaires (2 CPU, 2 Go de RAM) pour garantir la fluidité de <strong>Debian 12</strong>. L'installation a été réalisée via l'installeur textuel pour un contrôle total des partitions et des services.</p>
+        </div>
+
+        <div class="step">
+            <h3>2. Infrastructure Web</h3>
+            <p>Une fois le système prêt, nous avons installé et configuré le serveur <strong>Apache2</strong>. Nous avons également personnalisé le prompt du terminal et les droits utilisateurs (compte admin) pour sécuriser l'administration de la machine.</p>
+        </div>
+
+        <div class="step">
+            <h3>3. Workflow de Déploiement</h3>
+            <p>Pour lier le développement et la production, nous avons configuré une redirection de port (NAT 2222) permettant à <strong>PhpStorm</strong> de communiquer avec la VM via <strong>SFTP</strong>. Cela nous permet de déployer nos modifications HTML/CSS en temps réel.</p>
+        </div>
+
+        <div class="step">
+            <h3>4. Documentation & Design</h3>
+            <p>Enfin, nous avons conçu une interface moderne avec un thème <strong>"Dark & Tech"</strong> et documenté chaque étape cruciale à travers un tutoriel illustré de 21 captures d'écran, garantissant la reproductibilité de l'infrastructure.</p>
+        </div>
+    </section>
+    <section id="english-part">
+        <h2>Technical Video Analysis (English)</h2>
+        <div style="border: 1px solid #2ecc71; padding: 20px; border-radius: 8px;">
+            <p><em>Section in progress - Waiting for the Period B technical video.</em></p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2025-2026 - Binôme 05</p>
+</footer>
+</body>
+</html>
